@@ -3,3 +3,27 @@
 body{
     background: white;
 }
+
+.card {
+  width: 250px;
+  height: 350px;
+  border-radius: 15px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+#top-suit {
+  font-size: 60px;
+}
+
+#card-number {
+  font-size: 100px;
+  text-align: center;
+}
+
+#bottom-suit {
+  font-size: 60px;
+  transform: rotate(180deg);
+  align-self: flex-end;
+}
